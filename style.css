@@ -1,0 +1,35 @@
+#nota {
+  height: 100px !important;  /* Alto más grande */
+  width: 100%;               /* Ancho completo */
+  font-size: 18px;           /* Letra más grande */
+  padding: 2px;             /* Espacio interno */
+}
+#container-main{
+  display: flex;           /* Activa flexbox */
+  height: 100vh;           /* Altura pantalla completa */
+  gap: 30px;                  /* Sin espacio entre (o 20px) */
+}
+#container-izq {
+  width: 49%;             /* Deja 2% para separación */
+  padding: 20px;
+  margin-right: 2%;       /* Separación */
+  box-sizing: border-box;
+}
+
+#container-der {
+  width: 49%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#container-izq,
+#container-der {
+  border: 2px solid #000000;     /* Línea azul gruesa */
+  /* O más delgado: border: 1px solid #ccc; */
+}
+
+#guardar-notas {
+  position: absolute;
+  bottom: 20px;           /* 20px del fondo */
+  right: 20px;            /* 20px de la derecha */
+}

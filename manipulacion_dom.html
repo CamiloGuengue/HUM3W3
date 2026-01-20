@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <title>Bloc Notas</title>
+</head>
+<body>
+    <container id="container-main">
+        <container id="container-izq">
+            <h1>BLOC DE NOTAS</h1>
+            <p>haz clic en "agregar", para adicionar una nota al Bloc</p>
+            <textarea id="nota" name="nota" placeholder="Escribe tu nota aquí..."></textarea>
+            <br><br>
+            <button onclick="agregarNota()">agregar</button>
+        </container>
+        <container id="container-der">
+            <h1>Notas</h1>
+            <ul id="listaNotas">
+
+            </ul>
+            <button id="guardar-notas" onclick="guardarNotas()">Guardar Notas</button>
+        </container>
+    </container>
+
+
+    <script src="notas.js"></script>
+</body>
+</html>
